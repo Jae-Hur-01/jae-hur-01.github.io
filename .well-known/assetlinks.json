@@ -7,7 +7,10 @@
       "namespace": "android_app",
       "package_name": "io.github.jae_hur_01.classicrec",
       "sha256_cert_fingerprints": [
-        "D5:5B:8F:44:A1:7D:D1:18:26:71:1A:50:A2:4F:B0:39:6B:D8:C8:94:56:56:4D:8C:F3:F2:5C:B9:D1:AE:96:0E"
+        "D5:5B:8F:44:A1:7D:D1:18:26:71:1A:50:A2:4F:B0:39:6B:D8:C8:94:56:56:4D:8C:F3:F2:5C:B9:D1:AE:96:0E",
+        "9B:62:43:FF:4B:E6:F2:51:03:27:B7:FC:4E:C6:CA:60:CF:B6:41:F1:46:09:7A:DC:04:C9:11:4E:87:5C:9F:F0",
+        "9C:6C:9B:97:34:76:63:77:9E:A8:7A:8A:83:DD:B0:F0:57:15:9A:FB:1F:DE:15:7D:4A:7C:0D:0B:CD:BB:21:DE",
+        "1B:11:EC:51:DD:2E:7C:F8:A1:83:5D:2A:1F:94:85:8F:5D:74:BA:EA:B1:02:70:92:05:51:01:03:75:E2:9B:93"
       ]
     }
   }
