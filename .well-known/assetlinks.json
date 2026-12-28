@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jae_hur_01.classicrec",
+      "sha256_cert_fingerprints": [
+        "D5:5B:8F:44:A1:7D:D1:18:26:71:1A:50:A2:4F:B0:39:6B:D8:C8:94:56:56:4D:8C:F3:F2:5C:B9:D1:AE:96:0E"
+      ]
+    }
+  }
+]
