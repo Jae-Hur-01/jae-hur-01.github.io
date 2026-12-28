@@ -13,5 +13,17 @@
         "1B:11:EC:51:DD:2E:7C:F8:A1:83:5D:2A:1F:94:85:8F:5D:74:BA:EA:B1:02:70:92:05:51:01:03:75:E2:9B:93"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jae_hur_01.gurumap",
+      "sha256_cert_fingerprints": [
+        "0A:2B:D3:C3:8C:91:A9:BE:BA:96:F1:35:05:D8:20:2E:EE:AE:23:48:85:05:80:92:85:F5:15:0C:58:13:6D:E0"
+      ]
+    }
   }
 ]
